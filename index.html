@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tài liệu bổ trợ tiếng Nhật – N3K01</title>
+  <style>
+    body {
+      max-width: 640px;
+      margin: 32px auto;
+      padding: 0 16px;
+      font-family: system-ui, sans-serif;
+      background: #eef2ef;
+      color: #243b53;
+    }
+
+    ul { list-style: none; padding: 0; }
+    li { margin: 12px 0; }
+
+    li a {
+      display: block;
+      padding: 14px 16px;
+      border: 1px solid #d3ddd6;
+      border-radius: 12px;
+      background: white;
+      color: #235675;
+      font-weight: 600;
+      overflow-wrap: anywhere;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Tài liệu bổ trợ tiếng Nhật – N3K01</h1>
+    <p id="message" role="status">Đang tải danh sách tài liệu…</p>
+    <ul id="materials"></ul>
+  </main>
+
+  <script>
+    const titles = new Map([
+      ["N3K01_Flashcard_tu_vung_Unit5-8.html", "Ôn tập từ vựng Unit 5-8"]
+    ]);
+
+    const list = document.getElementById("materials");
+    const message = document.getElementById("message");
+
+    async function loadMaterials() {
+      try {
+        const response = await fetch(
+          "https://api.github.com/repos/min3-1/n3-bo-tro/contents?ref=main"
+        );
+
+        if (!response.ok) {
+          throw new Error(`GitHub API: ${response.status}`);
+        }
+
+        const files = await response.json();
+        const materials = files
+          .filter(file =>
+            file.type === "file" &&
+            /\.(html|pdf)$/i.test(file.name) &&
+            !/^index\.html$/i.test(file.name)
+          )
+          .sort((a, b) => a.name.localeCompare(b.name, "vi", { numeric: true }));
+
+        for (const file of materials) {
+          const item = document.createElement("li");
+          const link = document.createElement("a");
+          link.href = "./" + encodeURIComponent(file.name);
+          link.textContent = titles.get(file.name) ??
+            file.name.replace(/\.(html|pdf)$/i, "").replace(/_/g, " ");
+          item.append(link);
+          list.append(item);
+        }
+
+        message.hidden = materials.length > 0;
+        message.textContent = "Chưa có tài liệu.";
+      } catch {
+        message.textContent = "Chưa tải được danh sách. Vui lòng thử lại sau.";
+      }
+    }
+
+    loadMaterials();
+  </script>
+</body>
+</html>
