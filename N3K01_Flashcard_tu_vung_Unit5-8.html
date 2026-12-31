@@ -1,0 +1,463 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>N3K01 – TNCN Kiến trúc Unit 5–8・ことば</title>
+<meta name="claude:search" content="Bộ flashcard từ vựng tiếng Nhật chuyên ngành kiến trúc lớp N3K01, TNCN Kiến trúc Unit 5–8, ôn tập cuối khóa. Lật thẻ, nghe phát âm, đánh dấu đã thuộc, trắc nghiệm chọn nghĩa, cách đọc hoặc Kanji, tra danh sách theo từ loại.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Noto+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* Theo mẫu flashcard NEJ: thẻ giấy kẻ dòng, mặt sau màu mực. Tab theo Unit 5–8 (TNCN Kiến trúc, N3K01). */
+:root{
+  --paper:#EEF1EC; --surface:#FBFCF9; --ink:#1F3A5F; --ink-soft:#5A6B80;
+  --line:#D3DACF; --known:#4F7A35; --known-bg:#E3EDDA; --learn:#8E3B5E; --learn-bg:#F3E2EA;
+  --card-back:#1F3A5F; --card-back-ink:#F4F7FB; --accent:#B5862A; --hl:#F2C66D; --hl-ink:#9A6B12;
+  --jp:"Noto Sans JP","Hiragino Kaku Gothic ProN","Yu Gothic","Meiryo",sans-serif;
+  --vn:"Noto Sans",Roboto,"Segoe UI",Arial,sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --paper:#141A22; --surface:#1C2430; --ink:#DCE5F0; --ink-soft:#93A3B6;
+    --line:#2C3746; --known:#9CC77E; --known-bg:#24331C; --learn:#E39BBB; --learn-bg:#3A2230;
+    --card-back:#C9D8EA; --card-back-ink:#14202E; --accent:#E2B860; --hl:#8A4F00; --hl-ink:#E2B860; color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --paper:#141A22; --surface:#1C2430; --ink:#DCE5F0; --ink-soft:#93A3B6;
+  --line:#2C3746; --known:#9CC77E; --known-bg:#24331C; --learn:#E39BBB; --learn-bg:#3A2230;
+  --card-back:#C9D8EA; --card-back-ink:#14202E; --accent:#E2B860; --hl:#8A4F00; --hl-ink:#E2B860; color-scheme:dark;
+}
+*,*::before,*::after{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--paper);color:var(--ink);font-family:var(--vn);line-height:1.5;-webkit-font-smoothing:antialiased;font-size:15px}
+.wrap{max-width:720px;margin:0 auto;padding-block:28px 48px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+header{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:16px}
+.eyebrow{font-family:var(--jp);font-size:.8rem;font-weight:500;letter-spacing:.04em;color:var(--accent);margin:0 0 4px}
+h1{font-family:var(--jp);font-weight:700;font-size:clamp(1.4rem,4vw,1.9rem);margin:0;text-wrap:balance}
+h1 small{display:block;font-family:var(--vn);font-weight:500;font-size:.88rem;color:var(--ink-soft);margin-top:2px}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--learn);outline-offset:2px}
+.tabs{display:flex;gap:0;flex-wrap:wrap;border-bottom:1px solid var(--line);margin-bottom:16px}
+.tabs button{flex:none;white-space:nowrap;border:0;background:none;padding:10px 16px 9px;font-weight:600;font-size:.95rem;color:var(--ink-soft);border-bottom:3px solid transparent;margin-bottom:-1px}
+.tabs button[aria-selected="true"]{color:var(--ink);border-bottom-color:var(--accent)}
+.tabs button span{font-weight:500;font-size:.8rem;opacity:.75;margin-left:4px;font-variant-numeric:tabular-nums}
+.ext-note{font-size:.84rem;color:var(--ink-soft);background:var(--surface);border:1px dashed var(--line);border-radius:12px;padding:9px 14px;margin:-4px 0 14px}
+.bar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:18px}
+.seg{display:inline-flex;flex-wrap:wrap;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:3px}
+.seg button{border:0;background:none;padding:7px 14px;border-radius:999px;font-weight:500;font-size:.9rem;color:var(--ink-soft)}
+.seg button[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
+.chip{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:7px 14px;font-size:.9rem;font-weight:500}
+.chip[aria-pressed="true"]{background:var(--learn-bg);border-color:var(--learn);color:var(--learn)}
+select.chip{color:var(--ink);font-family:var(--vn);max-width:100%}
+.progress{display:flex;justify-content:space-between;font-size:.86rem;color:var(--ink-soft);margin:4px 2px 8px;font-variant-numeric:tabular-nums}
+.track{height:4px;background:var(--line);border-radius:4px;overflow:hidden;margin-bottom:16px}
+.track i{display:block;height:100%;background:var(--ink);transition:width .25s}
+.scene{perspective:1200px}
+.card{position:relative;width:100%;max-width:100%;aspect-ratio:16/10;min-height:340px;border:0;padding:0;background:none;transform-style:preserve-3d;transition:transform .5s cubic-bezier(.3,.7,.3,1)}
+.card.flipped{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;border-radius:20px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;padding:40px 20px 34px;backface-visibility:hidden;-webkit-backface-visibility:hidden;text-align:center}
+.front{background:var(--surface);border:1px solid var(--line);background-image:linear-gradient(var(--line) 1px,transparent 1px);background-size:100% 44px;background-position:0 22px}
+.back{background:var(--card-back);color:var(--card-back-ink);transform:rotateY(180deg)}
+.big{font-size:clamp(2.2rem,9vw,3.6rem);line-height:1.25;padding:0 10px;word-break:break-word}
+.big.long{font-size:clamp(1.5rem,6vw,2.4rem)}
+.front .big,.front .phr{background:var(--surface)}
+.front .big.vn{font-size:clamp(1.3rem,5vw,2rem);max-width:30ch}
+.phr{font-family:var(--jp);font-weight:500;font-size:clamp(1rem,3.6vw,1.25rem);padding:2px 10px;color:var(--ink-soft)}
+.front .phr.rd{font-size:clamp(1.15rem,4.6vw,1.7rem);color:var(--ink);opacity:.72}
+.scene{position:relative}
+.say{position:absolute;right:14px;bottom:12px;z-index:3;display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:7px 12px;font-size:.84rem;font-weight:600}
+.say svg,.say-s svg{width:16px;height:16px;flex:none}
+.say-s{border:1px solid var(--line);background:var(--surface);color:var(--ink-soft);border-radius:999px;width:36px;height:36px;display:inline-grid;place-items:center;padding:0}
+.q-prompt .phr{display:block;margin-top:4px;font-size:clamp(1.05rem,4vw,1.4rem)}
+.q-explain .say-s{width:32px;height:32px;vertical-align:middle;margin-left:8px}
+.jp{font-family:var(--jp);font-weight:500}
+.vn{font-family:var(--vn);font-weight:600}
+.b-read{font-family:var(--jp);font-weight:500;font-size:clamp(1.5rem,6vw,2.3rem);line-height:1.25}
+.b-word{font-family:var(--jp);font-weight:500;font-size:clamp(2rem,8vw,3rem);line-height:1.25;word-break:break-word}
+.b-word.long{font-size:clamp(1.4rem,5.5vw,2.1rem)}
+.b-hv{font-size:.88rem;font-weight:700;letter-spacing:.08em;opacity:.78}
+.b-vn{font-size:clamp(1.35rem,5.2vw,2rem);font-weight:700;line-height:1.3;max-width:24ch;text-wrap:balance}
+.b-vn.sm{font-size:clamp(1.05rem,3.6vw,1.3rem);font-weight:600;max-width:32ch}
+.ex{margin-top:12px;padding-top:12px;border-top:1px solid color-mix(in srgb,currentColor 22%,transparent);max-width:36em;width:100%;display:flex;flex-direction:column;align-items:center;gap:4px}
+.ex-jp{font-family:var(--jp);font-weight:500;font-size:clamp(1rem,3.8vw,1.2rem);line-height:2;display:inline-flex;align-items:center;gap:8px;flex-wrap:wrap;justify-content:center}
+.ex-jp rt{font-size:.55em;font-weight:400;opacity:.85}
+.ex-vn{font-size:.86rem;opacity:.82}
+.back mark{background:none;color:var(--hl);font-weight:700}
+mark{background:none;color:var(--hl-ink);font-weight:700}
+.back .say-s{background:transparent;color:inherit;border-color:color-mix(in srgb,currentColor 35%,transparent);width:30px;height:30px}
+.row .m .ex-s{display:block;font-family:var(--jp);font-size:.86rem;line-height:1.9;color:var(--ink-soft);margin-top:2px}
+.row .m .ex-s rt{font-size:.55em}
+.q-explain .ex-jp{display:block;font-size:1rem;margin-top:6px}
+.b-easy{font-size:.8rem;opacity:.75;max-width:44ch}
+.face .sub{position:absolute;bottom:12px;left:16px;right:16px;font-size:.82rem;opacity:.72}
+.focus{position:absolute;top:14px;left:16px;font-size:.82rem;font-weight:500;color:var(--ink-soft);font-family:var(--jp)}
+.back .focus{color:var(--card-back-ink);opacity:.7}
+.tag{position:absolute;top:14px;right:16px;font-size:.76rem;font-weight:600;padding:3px 10px;border-radius:999px;background:var(--known-bg);color:var(--known)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:16px}
+.round{width:52px;height:52px;flex:none;border-radius:50%;border:1px solid var(--line);background:var(--surface);font-size:1.3rem;display:grid;place-items:center}
+.marks{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
+.mk{border-radius:12px;padding:11px 16px;font-weight:600;font-size:.9rem;border:1.5px solid}
+.mk.learn{border-color:var(--learn);color:var(--learn);background:var(--learn-bg)}
+.mk.known{border-color:var(--known);color:var(--known);background:var(--known-bg)}
+.tools{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;align-items:center;margin-top:18px}
+.link{border:0;background:none;color:var(--ink-soft);font-size:.86rem;text-decoration:underline;text-underline-offset:3px;padding:6px 8px}
+.link.danger{color:var(--learn);font-weight:600}
+.hint{text-align:center;font-size:.78rem;color:var(--ink-soft);margin-top:6px}
+.q-type{margin-bottom:12px}
+.q-prompt{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:28px 20px;text-align:center;margin-bottom:14px}
+.q-ask{font-size:.84rem;color:var(--ink-soft);margin:0 0 6px}
+.q-prompt .big{font-size:clamp(1.8rem,7vw,2.6rem);display:block}
+.q-prompt .big.long{font-size:clamp(1.3rem,5vw,1.9rem)}
+.q-prompt .big.vn{font-size:clamp(1.3rem,5vw,1.9rem)}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media (max-width:480px){.opts{grid-template-columns:1fr}.card{aspect-ratio:auto;min-height:420px}.face{padding:40px 16px 52px}}
+.opt{border:1.5px solid var(--line);background:var(--surface);border-radius:14px;padding:14px;text-align:left;font-size:1.05rem;min-height:56px;display:flex;gap:10px;align-items:center;min-width:0}
+.opt span{min-width:0;word-break:break-word}
+.opt kbd{font-family:var(--vn);font-size:.74rem;border:1px solid var(--line);border-radius:6px;padding:1px 6px;color:var(--ink-soft)}
+.opt.right{border-color:var(--known);background:var(--known-bg);color:var(--known)}
+.opt.wrong{border-color:var(--learn);background:var(--learn-bg);color:var(--learn)}
+.q-explain{margin-top:12px;padding:12px 14px;border-radius:12px;background:var(--surface);border:1px dashed var(--line);font-size:.92rem}
+.q-explain .jp{font-size:1.1rem}
+.q-foot{display:flex;justify-content:space-between;align-items:center;margin-top:14px;font-size:.9rem;color:var(--ink-soft);font-variant-numeric:tabular-nums}
+.primary{background:var(--ink);color:var(--paper);border:0;border-radius:12px;padding:11px 20px;font-weight:600}
+.search{width:100%;padding:12px 14px;border-radius:12px;border:1px solid var(--line);background:var(--surface);color:var(--ink);font:inherit;font-size:16px;margin-bottom:12px}
+.grp{margin-bottom:14px}
+.grp h2{font-family:var(--vn);font-size:.95rem;margin:0 0 6px 4px;color:var(--ink-soft);font-weight:500}
+.grp h2 b{font-family:var(--jp);color:var(--accent);font-size:1.05rem;font-weight:700;margin-right:8px}
+.list{background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr) auto;gap:12px;align-items:center;padding:10px 16px;border-top:1px solid var(--line)}
+.row:first-child{border-top:0}
+.row .w{display:flex;flex-direction:column;min-width:0}
+.row .w .jp{font-size:1.2rem;line-height:1.35;word-break:break-word}
+.row .w .rd{font-family:var(--jp);font-size:.85rem;color:var(--ink-soft)}
+.row .m{min-width:0}
+.row .m .hv{font-size:.74rem;font-weight:700;letter-spacing:.06em;color:var(--accent)}
+.row .m .vn{font-weight:400;display:block}
+.dot{width:10px;height:10px;border-radius:50%;background:var(--line)}
+.dot.k{background:var(--known)}
+.empty{padding:24px;text-align:center;color:var(--ink-soft)}
+.src{font-size:.78rem;color:var(--ink-soft);text-align:center;margin-top:26px}
+.row.sp{grid-template-columns:minmax(0,1fr) minmax(0,1.4fr) auto auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div>
+      <p class="eyebrow">N3K01 · TNCN 建築 · 期末テスト対策</p>
+      <h1>専門日本語・ことば<small>Từ vựng Tiếng Nhật chuyên ngành Kiến trúc · <span id="total"></span> từ</small></h1>
+    </div>
+    <div class="seg" role="group" aria-label="Chế độ">
+      <button data-mode="cards" aria-pressed="true">Thẻ lật</button>
+      <button data-mode="quiz" aria-pressed="false">Trắc nghiệm</button>
+      <button data-mode="list" aria-pressed="false">Danh sách</button>
+    </div>
+  </header>
+
+  <div class="tabs" role="tablist" aria-label="Bộ từ">
+    <button role="tab" data-set="u5" aria-selected="true">Unit 5<span></span></button><button role="tab" data-set="u6" aria-selected="false">Unit 6<span></span></button><button role="tab" data-set="u7" aria-selected="false">Unit 7<span></span></button><button role="tab" data-set="u8" aria-selected="false">Unit 8<span></span></button>
+  </div>
+  <p class="ext-note" id="extNote" hidden></p>
+
+  <div class="bar">
+    <select class="chip" id="grpSel" aria-label="Chọn từ loại"></select>
+    <button class="chip" id="onlyLearn" aria-pressed="false">Chỉ từ chưa thuộc</button>
+  </div>
+
+  <section id="v-cards">
+    <div class="bar">
+      <div class="seg" role="group" aria-label="Mặt trước của thẻ">
+        <button data-dir="jv" aria-pressed="true">Từ → Nghĩa</button>
+        <button data-dir="vj" aria-pressed="false">Nghĩa → Từ</button>
+      </div>
+    </div>
+    <div class="progress"><span id="pos"></span><span id="knownCount"></span></div>
+    <div class="track"><i id="bar"></i></div>
+    <div class="scene">
+      <button class="card" id="card" aria-label="Bấm để lật thẻ">
+        <div class="face front"><span class="focus" id="focusF"></span><span class="tag" id="tagF" hidden>Đã thuộc</span><span class="big" id="frontTxt"></span><span class="phr rd" id="frontPhr"></span><span class="sub">Bấm để lật</span></div>
+        <div class="face back"><span class="focus" id="focusB"></span><span id="backBox" style="display:flex;flex-direction:column;align-items:center;gap:6px"></span></div>
+      </button>
+      <button class="say" id="sayCard" type="button" aria-label="Nghe phát âm" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z"/><path d="M16.5 8.5a5 5 0 0 1 0 7"/><path d="M19 6a8.5 8.5 0 0 1 0 12"/></svg>Nghe</button>
+    </div>
+    <div class="nav">
+      <button class="round" id="prev" aria-label="Thẻ trước">‹</button>
+      <div class="marks">
+        <button class="mk learn" id="mLearn">Chưa thuộc</button>
+        <button class="mk known" id="mKnown">Đã thuộc</button>
+      </div>
+      <button class="round" id="next" aria-label="Thẻ sau">›</button>
+    </div>
+    <div class="tools">
+      <button class="link" id="shuffle">Xáo trộn</button>
+      <button class="link" id="order">Về thứ tự gốc</button>
+      <button class="link" id="reset">Xóa đánh dấu</button>
+      <span id="resetConfirm" hidden><button class="link danger" id="resetYes">Xóa hết</button><button class="link" id="resetNo">Hủy</button></span>
+    </div>
+    <p class="hint">Phím tắt: Space lật thẻ · ← → chuyển thẻ · 1 chưa thuộc · 2 đã thuộc · P nghe phát âm · Trên điện thoại: vuốt trái/phải để chuyển thẻ</p>
+  </section>
+
+  <section id="v-quiz" hidden>
+    <div class="seg q-type" role="group" aria-label="Dạng câu hỏi">
+      <button data-qt="mean" aria-pressed="true">Chọn nghĩa</button>
+      <button data-qt="read" aria-pressed="false">Chọn cách đọc</button>
+      <button data-qt="kanji" aria-pressed="false">Chọn Kanji</button>
+    </div>
+    <div class="q-prompt"><p class="q-ask" id="qAsk"></p><span class="big" id="qTxt"></span><span class="phr" id="qPhr"></span></div>
+    <div class="opts" id="opts"></div>
+    <div class="q-explain" id="qExplain" hidden></div>
+    <div class="q-foot"><span id="score">Đúng 0 / 0</span><button class="primary" id="qNext" hidden>Câu tiếp</button></div>
+  </section>
+
+  <section id="v-list" hidden>
+    <input class="search" id="search" type="search" placeholder="Tìm theo từ, cách đọc, Hán Việt hoặc nghĩa">
+    <div id="list"></div>
+  </section>
+  <p class="src">Nguồn: 語彙リスト TNCN Kiến trúc Unit 5–8（読み物・会話）· Câu ví dụ dựa theo nội dung bài học · Lớp N3K01</p>
+</div>
+
+<script>
+{
+/* Từ loại | Từ (漢字, trống nếu chỉ viết kana) | ことば | Hán Việt | Nghĩa | Cách đọc nhiễu (trắc nghiệm) */
+const RAWS = {"u5": "Danh từ|顧客|こきゃく|CỐ KHÁCH|khách hàng|こきゃくう,こうきゃく,こっきゃく|{顧客[こきゃく]}の要望[ようぼう]を確認[かくにん]します。|Xác nhận yêu cầu của khách hàng.\nDanh từ|依頼|いらい|Y LẠI|yêu cầu, đề nghị (công việc)|いれい,いらいい,えいらい|プロジェクトの{依頼[いらい]}を受[う]けました。|Đã nhận yêu cầu thực hiện dự án.\nDanh từ|要望|ようぼう|YẾU VỌNG|nguyện vọng, yêu cầu (của khách)|ようぼうう,ようぼ,よううぼう|お客様[きゃくさま]の{要望[ようぼう]}を聞[き]きます。|Lắng nghe nguyện vọng của khách hàng.\nDanh từ|共用施設|きょうようしせつ|CỘNG DỤNG THI THIẾT|tiện ích dùng chung|きょうようしょせつ,きょうようしせつう,ぎょうようしせつ|敷地[しきち]に住宅[じゅうたく]と{共用施設[きょうようしせつ]}を整備[せいび]します。|Xây dựng nhà ở và tiện ích chung trên khu đất.\nDanh từ|緑地|りょくち|LỤC ĐỊA|khu cây xanh|りょぐち,りょくちゅ,りょくうち|住民[じゅうみん]が散歩[さんぽ]できる{緑地[りょくち]}にしたいです。|Muốn làm khu cây xanh để cư dân đi dạo.\nĐộng từ|重視する|じゅうしする|TRỌNG THỊ|chú trọng, coi trọng|じゅうじする,じゆうしする,じゅしする|安全性[あんぜんせい]を{重視[じゅうし]しています}。|Chúng tôi coi trọng tính an toàn.\nCụm từ|手間がかかる|てまがかかる|THỦ GIAN|tốn công|てあいだがかかる,でまがかかる,しゅまがかかる|この植物[しょくぶつ]は、手入[てい]れに{手間[てま]がかかりません}。|Loại cây này chăm sóc không tốn công.\nCụm từ|費用がかかる|ひようがかかる|PHÍ DỤNG|tốn chi phí|びようがかかる,ひゅようがかかる,ひよううがかかる|屋根[やね]を付[つ]けると、{費用[ひよう]がかかります}。|Làm mái che thì tốn chi phí.\nDanh từ|砂場|すなば|SA TRƯỜNG|bãi cát (khu chơi cát)|すうなば,ずなば,すなは|子[こ]どもが遊[あそ]べる{砂場[すなば]}を作[つく]ります。|Làm bãi cát để trẻ em chơi.\nĐộng từ|設ける|もうける|THIẾT|bố trí, thiết lập|せつける,もうかる,もける|住宅[じゅうたく]から見[み]えやすい場所[ばしょ]に遊具広場[ゆうぐひろば]を{設[もう]けます}。|Bố trí khu vui chơi ở chỗ dễ nhìn thấy từ khu nhà.\nDanh từ|検討|けんとう|KIỂM THẢO|xem xét, cân nhắc|けとう,けんとうう,けんどう|ご{検討[けんとう]}をお願[ねが]いいたします。|Kính mong anh/chị xem xét.\nĐộng từ|合わせる|あわせる|HỢP|điều chỉnh cho phù hợp|あいわせる,ごうわせる,あわせいる|利用者[りようしゃ]に{合[あ]わせて}、遊歩道[ゆうほどう]の幅[はば]を考[かんが]えます。|Cân nhắc độ rộng đường đi bộ cho phù hợp với người dùng.\nDanh từ|保護者|ほごしゃ|BẢO HỘ GIẢ|phụ huynh, người giám hộ|ぼごしゃ,ほごうしゃ,ほごしや|{保護者[ほごしゃ]}の意見[いけん]も聞[き]きます。|Lắng nghe cả ý kiến của phụ huynh.\nĐộng từ|見守る|みまもる|KIẾN THỦ|trông chừng, dõi theo|みょまもる,みまもうる,みゅまもる|親[おや]が子[こ]どもを{見守[みまも]って}います。|Cha mẹ đang trông chừng con.\nDanh từ|清掃|せいそう|THANH TẢO|vệ sinh, quét dọn|せいぞう,せそう,せいそ|砂場[すなば]の{清掃[せいそう]}は誰[だれ]がしますか。|Ai sẽ vệ sinh bãi cát?\nĐộng từ|移動する|いどうする|DI ĐỘNG|di chuyển|いどする,いとうする,いどううする|住宅[じゅうたく]から緑地[りょくち]まで安全[あんぜん]に{移動[いどう]できます}。|Có thể di chuyển an toàn từ khu nhà đến khu cây xanh.\nĐộng từ|設置する|せっちする|THIẾT TRÍ|lắp đặt|せっちょする,せちする,せいっちする|入口[いりぐち]の近[ちか]くにベンチを{設置[せっち]します}。|Lắp ghế băng gần lối vào.\nDanh từ|衛生面|えいせいめん|VỆ SINH DIỆN|mặt vệ sinh|えいせいめいん,えいぜいめん,えいせめん|{衛生面[えいせいめん]}についても考[かんが]える必要[ひつよう]があります。|Cũng cần suy nghĩ về mặt vệ sinh.\nDanh từ||ヘクタール||héc-ta||約[やく]2.5{ヘクタール}の敷地[しきち]です。|Khu đất rộng khoảng 2,5 héc-ta.\nĐộng từ|開発する|かいはつする|KHAI PHÁT|phát triển (khu đất, dự án)|かいばつする,がいはつする,かいぱつする|新[あたら]しい住宅地[じゅうたくち]を{開発[かいはつ]します}。|Phát triển khu dân cư mới.\nDanh từ|段差|だんさ|ĐOẠN SAI|bậc, chỗ chênh độ cao|だんざ,たんさ,ださ|{段差[だんさ]}を少[すく]なくして、歩[ある]きやすくします。|Giảm bậc chênh để dễ đi lại.\nDanh từ|自動販売機|じどうはんばいき|TỰ ĐỘNG PHIẾN MẠI CƠ|máy bán hàng tự động|じどうばんばいき,じどうはばいき,じどはんばいき|{自動販売機[じどうはんばいき]}で飲[の]み物[もの]を買[か]います。|Mua đồ uống ở máy bán hàng tự động.\nDanh từ|利用者|りようしゃ|LỢI DỤNG GIẢ|người sử dụng|りゅようしゃ,りょようしゃ,りようしや|{利用者[りようしゃ]}の年齢[ねんれい]を確認[かくにん]します。|Xác nhận độ tuổi của người sử dụng.\nDanh từ|初期案|しょきあん|SƠ KỲ ÁN|phương án ban đầu|しよきあん,じょきあん,しょきゅあん|{初期案[しょきあん]}を見[み]ながら打[う]ち合[あ]わせをします。|Họp trong khi xem phương án ban đầu.\nCụm từ|日が当たる|ひがあたる|NHẬT ĐƯƠNG|nắng chiếu vào|びがあたる,ひょがあたる,ひゅがあたる|ここは午後[ごご]、{日[ひ]が当[あ]たり}やすいです。|Chỗ này buổi chiều dễ bị nắng chiếu.\nDanh từ|日陰|ひかげ|NHẬT ÂM|bóng râm|びかげ,ひかげい,ひがげ|木[き]を植[う]えて{日陰[ひかげ]}を作[つく]ります。|Trồng cây để tạo bóng râm.\nĐộng từ|比較する|ひかくする|TỈ GIẢO|so sánh|ひかぐする,ひょかくする,ひゅかくする|AとBの案[あん]を{比較[ひかく]して}、決[き]めます。|So sánh phương án A và B rồi quyết định.\nCụm từ|道路を通る|どうろをとおる|ĐẠO LỘ THÔNG|đi qua đường (xe chạy)|とうろをとおる,どうろをどおる,どうろうをとおる|{道路[どうろ]を通[とお]らずに}緑地[りょくち]へ行[い]けます。|Có thể đến khu cây xanh mà không đi qua đường xe chạy.\nĐộng từ|優先する|ゆうせんする|ƯU TIÊN|ưu tiên|ゆうせいんする,ゆううせんする,ゆうせする|費用[ひよう]より使[つか]いやすさを{優先[ゆうせん]します}。|Ưu tiên sự dễ sử dụng hơn chi phí.\nĐộng từ|離す|はなす|LI|để cách xa (tha động từ)|りす,はなず,ばなす|机[つくえ]と机[つくえ]を少[すこ]し{離[はな]して}ください。|Hãy kê các bàn cách nhau một chút.\nĐộng từ|離れる|はなれる|LI|cách xa, rời xa (tự động từ)|りれる,ばなれる,はなられる|駅[えき]から少[すこ]し{離[はな]れた}場所[ばしょ]です。|Là chỗ hơi xa nhà ga.\nDanh từ||ルート||lộ trình, tuyến đường||安全[あんぜん]な{ルート}にしましょう。|Hãy chọn lộ trình an toàn.\nDanh từ|入口|いりぐち|NHẬP KHẨU|lối vào|いりゅぐち,いりくち,いりぐちゅ|{入口[いりぐち]}の近[ちか]くに案内板[あんないばん]を置[お]きます。|Đặt bảng chỉ dẫn gần lối vào.\nDanh từ|屋根|やね|ỐC CĂN|mái nhà, mái che|おくね,やこん,やねい|砂場[すなば]に{屋根[やね]}を付[つ]けます。|Làm mái che cho bãi cát.", "u6": "Động từ|目指す|めざす|MỤC CHỈ|hướng tới, nhắm đến|めさす,もくざす,めしす|安全[あんぜん]で快適[かいてき]な緑地[りょくち]を{目指[めざ]します}。|Hướng tới khu cây xanh an toàn và dễ chịu.\nDanh từ|南側|みなみがわ|NAM TRẮC|phía nam|みゅなみがわ,みなみゅがわ,みなみょがわ|敷地[しきち]の{南側[みなみがわ]}に入口[いりぐち]があります。|Lối vào nằm ở phía nam khu đất.\nDanh từ||メインエントランス||lối vào chính||{メインエントランス}から各施設[かくしせつ]へ行[い]けます。|Từ lối vào chính có thể đi đến các khu.\nDanh từ|管理棟|かんりとう|QUẢN LÝ ĐỐNG|tòa nhà quản lý|かんりどう,かりとう,かんりゅとう|入口[いりぐち]の近[ちか]くに{管理棟[かんりとう]}があります。|Gần lối vào có tòa nhà quản lý.\nDanh từ|遊具広場|ゆうぐひろば|DU CỤ QUẢNG TRƯỜNG|khu vui chơi (có trò chơi)|ゆうくひろば,ゆうぐひゅろば,ゆぐひろば|{遊具広場[ゆうぐひろば]}は子[こ]どもが安心[あんしん]して遊[あそ]べる場所[ばしょ]です。|Khu vui chơi là nơi trẻ em có thể yên tâm chơi.\nĐộng từ||つながる||nối, kết nối||それぞれの場所[ばしょ]は通路[つうろ]で{つながって}います。|Các khu được nối với nhau bằng lối đi.\nDanh từ|周囲|しゅうい|CHU VI|xung quanh|じゅうい,しゆうい,しゅい|{周囲[しゅうい]}の植栽[しょくさい]の高[たか]さに配慮[はいりょ]します。|Chú ý đến chiều cao cây trồng xung quanh.\nPhó từ|比較的|ひかくてき|TỈ GIẢO ĐÍCH|tương đối|ひかくってき,ひかくてぎ,ひかくてきゅ|{比較的[ひかくてき]}手入[てい]れが簡単[かんたん]な植物[しょくぶつ]です。|Là loại cây chăm sóc tương đối đơn giản.\nDanh từ|手入れ|ていれ|THỦ NHẬP|chăm sóc, bảo dưỡng|てはいれ,でいれ,しゅいれ|庭[にわ]の{手入[てい]れ}を毎週[まいしゅう]します。|Chăm sóc vườn hằng tuần.\nĐộng từ|取り入れる|とりいれる|THỦ NHẬP|đưa vào, áp dụng|とりゅいれる,とりょいれる,とうりいれる|新[あたら]しいアイデアを{取[と]り入[い]れます}。|Áp dụng ý tưởng mới.\nDanh từ|動線|どうせん|ĐỘNG TUYẾN|luồng di chuyển|どうせいん,どうせ,どうぜん|人[ひと]の{動線[どうせん]}を考[かんが]えて配置[はいち]します。|Bố trí có tính đến luồng di chuyển của người.\nĐộng từ|横断する|おうだんする|HOÀNH ĐOẠN|băng qua (đường)|おうだする,おうたんする,おううだんする|この道[みち]は{横断[おうだん]}しないでください。|Xin đừng băng qua con đường này.\nDanh từ|低木|ていぼく|ĐÊ MỘC|cây bụi thấp|ていほく,ていぼぐ,てぼく|花壇[かだん]の周[まわ]りに{低木[ていぼく]}を植[う]えます。|Trồng cây bụi thấp quanh bồn hoa.\nDanh từ|敷地境界線|しきちきょうかいせん|PHU ĐỊA CẢNH GIỚI TUYẾN|đường ranh giới khu đất|しぎちきょうかいせん,しきちきょうかいせ,しきぢきょうかいせん|{敷地境界線[しきちきょうかいせん]}の位置[いち]を確認[かくにん]します。|Xác nhận vị trí đường ranh giới khu đất.\nDanh từ|方位|ほうい|PHƯƠNG VỊ|phương hướng|ほううい,ほい,ぼうい|図面[ずめん]に{方位[ほうい]}を記載[きさい]します。|Ghi phương hướng lên bản vẽ.\nĐộng từ|示す|しめす|THỊ|chỉ ra, thể hiện|しょめす,しめいす,じめす|この線[せん]は通路[つうろ]を{示[しめ]して}います。|Đường này thể hiện lối đi.\nDanh từ|記号|きごう|KÝ HIỆU|ký hiệu|ぎごう,きごうう,きゅごう|図面[ずめん]には、植栽[しょくさい]を示[しめ]す{記号[きごう]}もあります。|Trên bản vẽ cũng có ký hiệu thể hiện cây trồng.\nĐộng từ|記載する|きさいする|KÝ TẢI|ghi (vào văn bản, bản vẽ)|きっさいする,きょさいする,ぎさいする|図面[ずめん]に縮尺[しゅくしゃく]を{記載[きさい]します}。|Ghi tỉ lệ lên bản vẽ.\nDanh từ|凡例|はんれい|PHÀM LỆ|chú giải (bản vẽ)|ばんれい,はんれ,はれい|右側[みぎがわ]の{凡例[はんれい]}をご覧[らん]ください。|Xin mời xem phần chú giải bên phải.\nDanh từ|縮尺|しゅくしゃく|SÚC XÍCH|tỷ lệ (bản vẽ)|しゅくじゃく,しゅくしゃぐ,じゅくしゃく|{縮尺[しゅくしゃく]}を使[つか]えば、実際[じっさい]の大[おお]きさが分[わ]かります。|Dùng tỉ lệ thì biết được kích thước thực tế.\nPhó từ||おおよそ||khoảng, đại khái||この部屋[へや]は{おおよそ}20平方[へいほう]メートルです。|Căn phòng này khoảng 20 m².\nĐộng từ|把握する|はあくする|BẢ ÁC|nắm bắt|はあくうする,はあぐする,ばあくする|全体[ぜんたい]の状況[じょうきょう]を{把握[はあく]します}。|Nắm bắt tình hình tổng thể.\nHậu tố|同士|どうし|ĐỒNG SĨ|(cùng loại) với nhau|どうじ,どし,どうしょ|施設[しせつ]{同士[どうし]}の距離[きょり]を説明[せつめい]します。|Giải thích khoảng cách giữa các khu với nhau.\nĐộng từ|触れる|ふれる|XÚC|đề cập đến; chạm vào|さわれる,ぶれる,しょくれる|安全性[あんぜんせい]にも{触[ふ]れながら}説明[せつめい]します。|Giải thích, có đề cập cả tính an toàn.\nDanh từ|断面図|だんめんず|ĐOẠN DIỆN ĐỒ|bản vẽ mặt cắt|だんめいんず,だめんず,たんめんず|{断面図[だんめんず]}で高[たか]さを確認[かくにん]します。|Xem chiều cao trên bản vẽ mặt cắt.\nDanh từ|平面図|へいめんず|BÌNH DIỆN ĐỒ|bản vẽ mặt bằng|べいめんず,へいめんす,へいめいんず|{平面図[へいめんず]}を見[み]ながら説明[せつめい]します。|Giải thích trong khi xem bản vẽ mặt bằng.\nDanh từ|配置図|はいちず|PHỐI TRÍ ĐỒ|bản vẽ bố trí tổng thể|はいちす,はいちょず,はいぢず|こちらが緑地[りょくち]の{配置図[はいちず]}です。|Đây là bản vẽ bố trí khu cây xanh.\nDanh từ|照明灯|しょうめいとう|CHIẾU MINH ĐĂNG|đèn chiếu sáng (ngoài trời)|しょうめとう,しょううめいとう,しょうめいと|通路[つうろ]に{照明灯[しょうめいとう]}を設置[せっち]します。|Lắp đèn chiếu sáng dọc lối đi.\nDanh từ|舗装|ほそう|PHÔ TRANG|lát mặt đường|ほうそう,ほそ,ほそうう|通路[つうろ]の{舗装[ほそう]}を決[き]めます。|Quyết định cách lát mặt lối đi.\nDanh từ|歩道|ほどう|BỘ ĐẠO|vỉa hè, đường đi bộ|ほど,ほうどう,ほとう|{歩道[ほどう]}を広[ひろ]くします。|Mở rộng đường đi bộ.\nPhó từ||それぞれ||mỗi, từng||{それぞれ}の色[いろ]の意味[いみ]を説明[せつめい]します。|Giải thích ý nghĩa của từng màu.\nDanh từ|点線|てんせん|ĐIỂM TUYẾN|đường nét đứt|でんせん,てんせいん,ていんせん|図面[ずめん]の{点線[てんせん]}は何[なに]を表[あらわ]していますか。|Đường nét đứt trên bản vẽ biểu thị gì?\nĐộng từ|表す|あらわす|BIỂU|biểu thị, thể hiện|ひょうす,あわらす,おもわす|この色[いろ]は花壇[かだん]を{表[あらわ]して}います。|Màu này biểu thị bồn hoa.\nDanh từ|範囲|はんい|PHẠM VI|phạm vi|はんいい,ばんい,はんえ|調査[ちょうさ]の{範囲[はんい]}を決[き]めます。|Quyết định phạm vi khảo sát.\nDanh từ|概要|がいよう|KHÁI YẾU|khái quát, tổng quan|かいよう,がいようう,がいよ|以上[いじょう]が計画[けいかく]の{概要[がいよう]}です。|Trên đây là khái quát kế hoạch.\nTiền tố|各〜|かく〜|CÁC|các, mỗi|かくう〜,がく〜,かぐ〜|{各[かく]}部屋[へや]に窓[まど]があります。|Mỗi phòng đều có cửa sổ.\nDanh từ|全体|ぜんたい|TOÀN THỂ|toàn bộ, tổng thể|ぜたい,せんたい,ぜいんたい|まず、{全体[ぜんたい]}の配置[はいち]からご説明[せつめい]します。|Trước tiên, tôi xin giải thích bố trí tổng thể.", "u7": "Động từ|感じる|かんじる|CẢM|cảm thấy, cảm nhận|かんしる,がんじる,かじる|日本[にほん]の文化[ぶんか]を{感[かん]じながら}過[す]ごせます。|Có thể thư giãn trong khi cảm nhận văn hóa Nhật.\nĐộng từ|限る|かぎる|HẠN|giới hạn|げんる,かきる,がぎる|{限[かぎ]られた}時間[じかん]で情報[じょうほう]を集[あつ]めます。|Thu thập thông tin trong thời gian có hạn.\nPhó từ|事前に|じぜんに|SỰ TIỀN|trước (khi làm gì)|じせんに,じぜに,じぜいんに|{事前[じぜん]に}調査計画[ちょうさけいかく]を立[た]てます。|Lập kế hoạch khảo sát từ trước.\nDanh từ|形状|けいじょう|HÌNH TRẠNG|hình dạng|げいじょう,けいじょうう,けいじよう|敷地[しきち]の{形状[けいじょう]}を確認[かくにん]します。|Xác nhận hình dạng khu đất.\nDanh từ|既存|きぞん|KÝ TỒN|có sẵn, hiện có|きそん,きぞうん,きぞ|{既存[きぞん]}の樹木[じゅもく]を記録[きろく]します。|Ghi lại các cây hiện có.\nDanh từ|配置|はいち|PHỐI TRÍ|bố trí|はいぢ,はいちょ,はいちゅ|庭園[ていえん]の{配置[はいち]}を考[かんが]えます。|Suy nghĩ cách bố trí khu vườn.\nDanh từ|高低差|こうていさ|CAO ĐÊ SAI|chênh lệch độ cao|こうていざ,こていさ,ごうていさ|敷地[しきち]の{高低差[こうていさ]}を測[はか]ります。|Đo chênh lệch độ cao của khu đất.\nDanh từ|巻尺|まきじゃく|QUYỂN XÍCH|thước dây|まぎじゃく,まきゅじゃく,まきじゃくう|{巻尺[まきじゃく]}で長[なが]さを測[はか]ります。|Đo chiều dài bằng thước dây.\nDanh từ|レーザー距離計|レーザーきょりけい|CỰ LY KẾ|máy đo khoảng cách laser|レーザーきょりけ,レーザーきょりゅけい,レーザーきよりけい|{レーザー距離計[きょりけい]}で距離[きょり]を確認[かくにん]します。|Xác nhận khoảng cách bằng máy đo laser.\nĐộng từ|観察する|かんさつする|QUAN SÁT|quan sát|かんさつうする,かさつする,がんさつする|現地[げんち]を歩[ある]いて{観察[かんさつ]します}。|Đi bộ quan sát hiện trường.\nĐộng từ|記録する|きろくする|KÝ LỤC|ghi chép, ghi lại|きゅろくする,きろぐする,ぎろくする|写真[しゃしん]を撮[と]って{記録[きろく]します}。|Chụp ảnh để ghi lại.\nDanh từ|過去|かこ|QUÁ KHỨ|quá khứ, trước đây|がこ,かご,かこう|{過去[かこ]}の大雨[おおあめ]の状況[じょうきょう]を聞[き]きます。|Hỏi tình hình những trận mưa lớn trước đây.\nPhó từ|効率よく|こうりつよく|HIỆU SUẤT|một cách hiệu quả|こうりゅつよく,ごうりつよく,こりつよく|仕事[しごと]を{効率[こうりつ]よく}進[すす]めます。|Tiến hành công việc một cách hiệu quả.\nDanh từ|役割分担|やくわりぶんたん|DỊCH CÁT PHÂN ĐẢM|phân chia nhiệm vụ|やくわりゅぶんたん,やくわりぶうんたん,やくわりぶたん|チームで{役割分担[やくわりぶんたん]}を決[き]めます。|Quyết định phân công nhiệm vụ trong nhóm.\nDanh từ|聞き取り|ききとり|VĂN THỦ|hỏi để thu thập thông tin|ききとうり,ききっとり,ききどり|管理担当者[かんりたんとうしゃ]への{聞[き]き取[と]り}を担当[たんとう]します。|Phụ trách hỏi thông tin từ người quản lý.\nDanh từ|日程|にってい|NHẬT TRÌNH|lịch trình|にゅってい,にょってい,にっでい|調査[ちょうさ]の{日程[にってい]}を決[き]めます。|Quyết định lịch khảo sát.\nDanh từ|方向|ほうこう|PHƯƠNG HƯỚNG|hướng, phương hướng|ほうごう,ほうこ,ほううこう|来週[らいしゅう]行[おこな]う{方向[ほうこう]}で調整[ちょうせい]しています。|Đang sắp xếp theo hướng tiến hành vào tuần sau.\nCụm từ|気になる|きになる|KHÍ|để ý, bận tâm|きゅになる,きょになる,ぎになる|午後[ごご]は{気[き]になる}場所[ばしょ]を詳[くわ]しく調[しら]べます。|Buổi chiều tìm hiểu kỹ những chỗ đáng chú ý.\nDanh từ||メジャー||thước dây (cách gọi thông dụng)||{メジャー}とカメラを準備[じゅんび]します。|Chuẩn bị thước dây và máy ảnh.\nDanh từ|方位磁石|ほういじしゃく|PHƯƠNG VỊ TỪ THẠCH|la bàn|ぼういじしゃく,ほういじしゃくう,ほういじじゃく|{方位磁石[ほういじしゃく]}で北[きた]を確認[かくにん]します。|Xác định hướng bắc bằng la bàn.\nDanh từ|筆記用具|ひっきようぐ|BÚT KÝ DỤNG CỤ|dụng cụ viết|ひゅっきようぐ,ひっぎようぐ,ひっきようぐう|{筆記用具[ひっきようぐ]}を持[も]って行[い]きます。|Mang theo dụng cụ viết.\nDanh từ|記録用のシート|きろくようのシート|KÝ LỤC DỤNG|phiếu ghi chép|きゅろくようのシート,きろくうようのシート,きろくよううのシート|{記録用[きろくよう]のシート}に書[か]きます。|Ghi vào phiếu ghi chép.\nDanh từ|待ち合わせ|まちあわせ|ĐÃI HỢP|hẹn gặp|まぢあわせ,まちゅあわせ,まちょあわせ|{待[ま]ち合[あ]わせ}の場所[ばしょ]と時間[じかん]を確認[かくにん]します。|Xác nhận địa điểm và giờ hẹn gặp.\nTính từ|明確な|めいかくな|MINH XÁC|rõ ràng|めいかっくな,めいかくうな,めいかぐな|目的[もくてき]を{明確[めいかく]に}します。|Làm rõ mục đích.\nDanh từ|現地調査|げんちちょうさ|HIỆN ĐỊA ĐIỀU TRA|khảo sát hiện trường|げんぢちょうさ,げいんちちょうさ,げんちぢょうさ|設計[せっけい]の前[まえ]に{現地調査[げんちちょうさ]}をします。|Khảo sát hiện trường trước khi thiết kế.\nDanh từ|現場|げんば|HIỆN TRƯỜNG|hiện trường, công trường|げば,げんは,げいんば|毎朝[まいあさ]、{現場[げんば]}に行[い]きます。|Sáng nào tôi cũng ra công trường.\nDanh từ|項目|こうもく|HẠNG MỤC|hạng mục|こうもうく,こううもく,こうもぐ|調査[ちょうさ]{項目[こうもく]}を整理[せいり]します。|Sắp xếp các hạng mục khảo sát.\nDanh từ|日当たり|ひあたり|NHẬT ĐƯƠNG|ánh nắng, độ đón nắng|びあたり,ひょあたり,ひゅあたり|{日当[ひあ]たり}がいい部屋[へや]です。|Là căn phòng đón nắng tốt.\nDanh từ|風向き|かぜむき|PHONG HƯỚNG|hướng gió|かせむき,かぜいむき,がぜむき|{風向[かぜむ]き}を確認[かくにん]します。|Xác nhận hướng gió.\nDanh từ|周辺|しゅうへん|CHU BIÊN|xung quanh, khu lân cận|しゅうべん,しゅうへ,しゅううへん|駅[えき]の{周辺[しゅうへん]}には店[みせ]が多[おお]いです。|Quanh nhà ga có nhiều cửa hàng.\nDanh từ|状態|じょうたい|TRẠNG THÁI|trạng thái, tình trạng|じようたい,しょうたい,じょたい|地面[じめん]の{状態[じょうたい]}を調[しら]べます。|Kiểm tra tình trạng mặt đất.\nDanh từ|雨水|あまみず|VŨ THỦY|nước mưa|あまみゅず,あまみずう,あまみす|{雨水[あまみず]}の流[なが]れを調[しら]べます。|Tìm hiểu dòng chảy của nước mưa.\nDanh từ|許可|きょか|HỨA KHẢ|sự cho phép|きょが,きよか,ぎょか|施設[しせつ]に入[はい]る{許可[きょか]}を取[と]ります。|Xin phép vào cơ sở.\nĐộng từ|調整する|ちょうせいする|ĐIỀU CHỈNH|điều chỉnh, sắp xếp|ちょせいする,ぢょうせいする,ちょううせいする|管理担当者[かんりたんとうしゃ]と日程[にってい]を{調整[ちょうせい]します}。|Sắp xếp lịch với người quản lý.\nCụm từ|見て回る|みてまわる|KIẾN HỒI|đi xem một vòng|みゅてまわる,みていまわる,みょてまわる|工場[こうじょう]の中[なか]を{見[み]て回[まわ]りました}。|Đã đi xem một vòng bên trong nhà máy.\nDanh từ|交流|こうりゅう|GIAO LƯU|giao lưu|こりゅう,こうりゆう,ごうりゅう|日本[にほん]とベトナムの{交流[こうりゅう]}イベントです。|Là sự kiện giao lưu Nhật – Việt.\nCụm từ|水が引く|みずがひく|THỦY DẪN|nước rút|みすがひく,みゅずがひく,みずがぴく|雨[あめ]がやんで、やっと{水[みず]が引[ひ]きました}。|Mưa tạnh, cuối cùng nước cũng rút.\nĐộng từ|流れ込む|ながれこむ|LƯU NHẬP|chảy vào|ながれこうむ,ながれごむ,ながれいこむ|川[かわ]の水[みず]が海[うみ]に{流[なが]れ込[こ]みます}。|Nước sông chảy ra biển.\nĐộng từ||あふれる||tràn||大雨[おおあめ]で川[かわ]の水[みず]が{あふれました}。|Mưa lớn làm nước sông tràn.\nDanh từ|中央付近|ちゅうおうふきん|TRUNG ƯƠNG PHÓ CẬN|khu vực gần trung tâm|ぢゅうおうふきん,ちゅうおうふぎん,ちゅうおうふき|広場[ひろば]は敷地[しきち]の{中央付近[ちゅうおうふきん]}にあります。|Quảng trường nằm gần trung tâm khu đất.\nĐộng từ|生かす|いかす|SINH|phát huy, tận dụng|いきかす,なまかす,せいかす|古[ふる]い建物[たてもの]の雰囲気[ふんいき]を{生[い]かした}デザインです。|Là thiết kế tận dụng không khí của tòa nhà cũ.\nDanh từ|落ち葉|おちば|LẠC DIỆP|lá rụng|おうちば,おぢば,おちゅば|秋[あき]は{落[お]ち葉[ば]}が多[おお]くなります。|Mùa thu lá rụng nhiều.\nĐộng từ|保つ|たもつ|BẢO|giữ, duy trì|たもうつ,ほつ,たまつ|部屋[へや]の温度[おんど]を一定[いってい]に{保[たも]ちます}。|Giữ nhiệt độ phòng ổn định.\nTính từ|定期的な|ていきてきな|ĐỊNH KỲ ĐÍCH|định kỳ|ていきってきな,ていぎてきな,ていきてっきな|機械[きかい]を{定期的[ていきてき]に}点検[てんけん]します。|Kiểm tra máy móc định kỳ.\nĐộng từ|確保する|かくほする|XÁC BẢO|đảm bảo, dành ra|かぐほする,かくうほする,かくぼする|作業[さぎょう]の時間[じかん]を{確保[かくほ]します}。|Dành ra thời gian làm việc.\nDanh từ|候補地|こうほち|HẬU BỔ ĐỊA|địa điểm dự kiến|こうほぢ,ごうほち,こうぽち|新[あたら]しい公園[こうえん]の{候補地[こうほち]}を探[さが]します。|Tìm địa điểm dự kiến cho công viên mới.\nDanh từ|配置案|はいちあん|PHỐI TRÍ ÁN|phương án bố trí|はいぢあん,はいちゅあん,ばいちあん|調査結果[ちょうさけっか]をもとに{配置案[はいちあん]}を作[つく]ります。|Lập phương án bố trí dựa trên kết quả khảo sát.\nDanh từ|可能性|かのうせい|KHẢ NĂNG TÍNH|khả năng|かのうせ,かのううせい,かのせい|明日[あした]は雨[あめ]が降[ふ]る{可能性[かのうせい]}があります。|Ngày mai có khả năng trời mưa.\nCụm từ|バランスを取る|バランスをとる|THỦ|giữ cân bằng|バランスをする,バランスをいる,バランスをもつ|仕事[しごと]と生活[せいかつ]の{バランスを取[と]ります}。|Giữ cân bằng giữa công việc và cuộc sống.\nĐộng từ|賛成する|さんせいする|TÁN THÀNH|tán thành, đồng ý|させいする,さんせする,さんぜいする|私[わたし]もその案[あん]に{賛成[さんせい]です}。|Tôi cũng tán thành phương án đó.\nCụm từ|目に入る|めにはいる|MỤC NHẬP|lọt vào mắt, nhìn thấy|めにぱいる,めにばいる,めいにはいる|窓[まど]を開[あ]けると、海[うみ]が{目[め]に入[はい]ります}。|Mở cửa sổ ra là thấy biển.\nDanh từ|景色|けしき|CẢNH SẮC|phong cảnh|けしっき,けしゅき,けしきゅ|ここから美[うつく]しい{景色[けしき]}が見[み]えます。|Từ đây nhìn thấy phong cảnh đẹp.\nDanh từ|普段|ふだん|PHỔ ĐOẠN|thường ngày|ふだ,ふたん,ふうだん|{普段[ふだん]}はバスで通勤[つうきん]しています。|Thường ngày tôi đi làm bằng xe buýt.\nDanh từ|次回|じかい|THỨ HỒI|lần tới|じがい,しかい,つぎかい|{次回[じかい]}の打[う]ち合[あ]わせは金曜日[きんようび]です。|Buổi họp lần tới là thứ Sáu.\nTính từ|具体的な|ぐたいてきな|CỤ THỂ ĐÍCH|cụ thể|ぐたいてぎな,ぐたいていきな,ぐだいてきな|{具体的[ぐたいてき]に}説明[せつめい]してください。|Hãy giải thích cụ thể.", "u8": "Danh từ|小規模|しょうきぼ|TIỂU QUY MÔ|quy mô nhỏ|じょうきぼ,しょきぼ,しょうぎぼ|{小規模[しょうきぼ]}なオフィスを設計[せっけい]します。|Thiết kế văn phòng quy mô nhỏ.\nDanh từ|拠点|きょてん|CỨ ĐIỂM|cơ sở, chi nhánh|ぎょてん,きょて,きょでん|日本企業[にほんきぎょう]のベトナム{拠点[きょてん]}です。|Là chi nhánh tại Việt Nam của công ty Nhật.\nTính từ|有効な|ゆうこうな|HỮU HIỆU|có hiệu quả|ゆうごうな,ゆううこうな,ゆうこううな|限[かぎ]られた敷地[しきち]を{有効[ゆうこう]に}使[つか]います。|Sử dụng hiệu quả khu đất có hạn.\nDanh từ|社員同士|しゃいんどうし|XÃ VIÊN ĐỒNG SĨ|giữa các nhân viên với nhau|しやいんどうし,しゃいんどし,しゃいんどうしょ|{社員同士[しゃいんどうし]}が話[はな]しやすい空間[くうかん]です。|Là không gian nhân viên dễ trò chuyện với nhau.\nDanh từ|執務スペース|しつむスペース|CHẤP VỤ|khu làm việc|しゅつむスペース,しょつむスペース,しづむスペース|{執務[しつむ]スペース}を広[ひろ]くしたいです。|Muốn mở rộng khu làm việc.\nDanh từ|中庭|なかにわ|TRUNG ĐÌNH|sân trong|ながにわ,なかにょわ,なかにゅわ|{中庭[なかにわ]}に木[き]を植[う]えます。|Trồng cây ở sân trong.\nDanh từ|多目的スペース|たもくてきスペース|ĐA MỤC ĐÍCH|không gian đa năng|たもうくてきスペース,たもくてきょスペース,たもくてきゅスペース|{多目的[たもくてき]スペース}で休憩[きゅうけい]します。|Nghỉ ngơi ở không gian đa năng.\nDanh từ|素材|そざい|TỐ TÀI|vật liệu, chất liệu|ぞざい,そうざい,そさい|室内[しつない]に木[き]の{素材[そざい]}を使[つか]います。|Dùng chất liệu gỗ trong phòng.\nDanh từ|少人数|しょうにんずう|THIỂU NHÂN SỐ|số ít người, nhóm nhỏ|じょうにんずう,しょうにんずうう,しようにんずう|{少人数[しょうにんずう]}の打[う]ち合[あ]わせに使[つか]えます。|Có thể dùng cho cuộc họp ít người.\nHậu tố|〜程度|〜ていど|TRÌNH ĐỘ|khoảng ~ (mức độ)|〜ていと,〜ていどう,〜でいど|工事[こうじ]は3か月[げつ]{程度[ていど]}かかります。|Thi công mất khoảng 3 tháng.\nDanh từ|可動式|かどうしき|KHẢ ĐỘNG THỨC|loại di động được|かどうしぎ,かどうじき,かどしき|{可動式[かどうしき]}の棚[たな]を使[つか]います。|Dùng loại kệ di động được.\nDanh từ|間仕切り|まじきり|GIAN SĨ THIẾT|vách ngăn|まじぎり,まじきゅり,まじきょり|{間仕切[まじき]り}を開[あ]けると、広[ひろ]い部屋[へや]になります。|Mở vách ngăn ra thì thành căn phòng rộng.\nĐộng từ|区切る|くぎる|KHU THIẾT|phân chia, ngăn ra|ぐぎる,くきる,くうぎる|スペースを二[ふた]つに{区切[くぎ]ります}。|Chia không gian làm hai.\nDanh từ|防音性|ぼうおんせい|PHÒNG ÂM TÍNH|khả năng cách âm|ぼうおせい,ほうおんせい,ぼうおんぜい|この部屋[へや]は{防音性[ぼうおんせい]}が高[たか]いです。|Căn phòng này cách âm tốt.\nĐộng từ|反映する|はんえいする|PHẢN ÁNH|phản ánh, đưa vào|はんえする,ばんえいする,はえいする|みんなの意見[いけん]を計画[けいかく]に{反映[はんえい]させます}。|Đưa ý kiến của mọi người vào kế hoạch.\nDanh từ|複数|ふくすう|PHỨC SỐ|nhiều, số nhiều|ふくうすう,ふくずう,ふくっすう|{複数[ふくすう]}の方法[ほうほう]を検討[けんとう]します。|Xem xét nhiều cách làm.\nĐộng từ|影響する|えいきょうする|ẢNH HƯỞNG|ảnh hưởng|えきょうする,えいきょする,えいぎょうする|天気[てんき]が工事[こうじ]に{影響[えいきょう]します}。|Thời tiết ảnh hưởng đến việc thi công.\nĐộng từ|対応する|たいおうする|ĐỐI ỨNG|ứng phó, đáp ứng|だいおうする,たいおする,たいおううする|急[きゅう]なトラブルにも{対応[たいおう]できる}ようにします。|Chuẩn bị để có thể ứng phó cả sự cố bất ngờ.\nĐộng từ|落ち着く|おちつく|LẠC TRƯỚC|bình tĩnh; (không gian) ấm cúng|おちゅつく,おぢつく,おちつうく|木[き]の素材[そざい]で{落[お]ち着[つ]いた}雰囲気[ふんいき]になります。|Chất liệu gỗ tạo không khí ấm cúng.\nDanh từ|自然光|しぜんこう|TỰ NHIÊN QUANG|ánh sáng tự nhiên|しせんこう,しょぜんこう,しゅぜんこう|{自然光[しぜんこう]}がたくさん入[はい]る部屋[へや]です。|Là căn phòng có nhiều ánh sáng tự nhiên.\nDanh từ|案|あん|ÁN|phương án|えん,あい,あな|いい{案[あん]}がありますか。|Có phương án nào hay không?\nĐộng từ|想定する|そうていする|TƯỞNG ĐỊNH|giả định, dự tính|そうでいする,そううていする,そていする|雨[あめ]の日[ひ]も{想定[そうてい]して}計画[けいかく]します。|Lập kế hoạch có tính đến cả ngày mưa.\nĐộng từ|収納する|しゅうのうする|THU NẠP|cất, xếp gọn vào|しゅうのううする,しゅのうする,しゆうのうする|使[つか]わない椅子[いす]を倉庫[そうこ]に{収納[しゅうのう]します}。|Cất ghế không dùng vào kho.\nDanh từ|天井|てんじょう|THIÊN TỈNH|trần nhà|てんしょう,てじょう,ていんじょう|この部屋[へや]は{天井[てんじょう]}が高[たか]いです。|Căn phòng này trần cao.\nDanh từ|照明|しょうめい|CHIẾU MINH|đèn, hệ thống chiếu sáng|しようめい,しょめい,しょううめい|{照明[しょうめい]}を明[あか]るくします。|Làm đèn sáng hơn.\nDanh từ|利用人数|りようにんずう|LỢI DỤNG NHÂN SỐ|số người sử dụng|りようにゅんずう,りようにんず,りようにずう|会議室[かいぎしつ]の{利用人数[りようにんずう]}を確認[かくにん]します。|Xác nhận số người sử dụng phòng họp."};
+const NOTES = {"u5": "Unit 5・顧客の要望を確認しよう – Xác nhận yêu cầu của khách hàng", "u6": "Unit 6・図面の内容を説明しよう – Giải thích nội dung bản vẽ", "u7": "Unit 7・現地調査の結果を報告しよう – Khảo sát & báo cáo hiện trường", "u8": "Unit 8・設計変更に対応しよう – Ứng phó thay đổi thiết kế"};
+
+const JPG={"Động từ":"どうし","Danh từ":"めいし","Đại từ":"だいめいし","Tính từ":"けいようし","Phó từ":"ふくし","Liên từ":"せつぞくし","Lượng từ":"じょすうし","Hậu tố":"せつびご","Tiền tố":"せっとうご","Cụm từ":"ひょうげん","Chào hỏi":"あいさつ","Đếm ～本":"～ほん・ぼん・ぽん","Đếm ～杯":"～はい・ばい・ぱい","Thứ":"ようび","Thời gian":"じかんのことば","Tháng":"～がつ","Ngày":"～にち・～か","Thán từ":"かんどうし","Trợ từ":"じょし"};
+const parse=raw=>raw.trim().split("\n").map((l,i)=>{
+  const [g,k,r,hv,vn,dis,ex,exv]=l.split("|").map(s=>(s||"").trim());
+  return {id:i,g,hasK:!!k,w:k||r,r,hv,vn,dis:dis?dis.split(","):[],ex,exv};
+});
+const SETS={};for(const s in RAWS)SETS[s]=parse(RAWS[s]);
+const KEYBASE="n3k01-tncn-u5-8";
+const KNOWN={};
+for(const s in SETS){KNOWN[s]=new Set();try{KNOWN[s]=new Set(JSON.parse(localStorage.getItem(KEYBASE+"-"+s)||"[]"))}catch(e){}}
+
+let set="main", WORDS=SETS.main, GROUPS=[], known=KNOWN.main;
+let mode="cards", dir="jv", qt="mean", grp="all", onlyLearn=false, order=[], idx=0;
+const save=()=>{try{localStorage.setItem(KEYBASE+"-"+set,JSON.stringify([...known]))}catch(e){}};
+const $=id=>document.getElementById(id);
+for(const s in SETS){const c=document.querySelector(`[data-set="${s}"] span`);if(c)c.textContent="· "+SETS[s].length;}
+
+if(Object.keys(SETS).length<2) document.querySelector(".tabs").style.display="none";
+function useSet(s){
+  set=s; WORDS=SETS[s]; known=KNOWN[s];
+  GROUPS=[...new Set(WORDS.map(w=>w.g))];
+  order=WORDS.map(w=>w.id); idx=0; grp="all";
+  $("total").textContent=WORDS.length;
+  $("grpSel").innerHTML='<option value="all">Tất cả từ loại</option>'+GROUPS.map(g=>`<option value="${g}">${g}（${JPG[g]}）· ${WORDS.filter(w=>w.g===g).length} từ</option>`).join("");
+  document.querySelectorAll("[data-set]").forEach(b=>b.setAttribute("aria-selected",b.dataset.set===s));
+  $("extNote").hidden=!NOTES[s]; $("extNote").textContent=NOTES[s]||"";
+  right=0; total=0; $("score").textContent="Đúng 0 / 0";
+}
+
+const inScope=w=>(grp==="all"||w.g===grp);
+const deck=()=>order.map(i=>WORDS[i]).filter(inScope).filter(w=>!onlyLearn||!known.has(w.id));
+const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;};
+const el=(tag,cls,txt)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e;};
+const gLabel=w=>`${w.g}（${JPG[w.g]}）`;
+const isLong=t=>[...t].length>7;
+
+/* Phát âm — giọng đọc tiếng Nhật có sẵn của trình duyệt (đọc theo cách đọc kana) */
+const SPK=`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z"/><path d="M16.5 8.5a5 5 0 0 1 0 7"/><path d="M19 6a8.5 8.5 0 0 1 0 12"/></svg>`;
+const canSay=(()=>{try{return "speechSynthesis" in window && typeof SpeechSynthesisUtterance!=="undefined";}catch(e){return false;}})();
+let jaVoice=null;
+const pickVoice=()=>{try{const vs=speechSynthesis.getVoices();jaVoice=vs.find(v=>/^ja/i.test(v.lang))||null;}catch(e){}};
+if(canSay){pickVoice();try{speechSynthesis.onvoiceschanged=pickVoice;}catch(e){}}
+const sayText=w=>w.r.split("／")[0].replace(/[～〜]/g,"").replace(/[（）()]/g," ").replace(/N(の)/g,"$1").trim();
+function say(w){
+  if(!canSay||!w) return;
+  try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(sayText(w));u.lang="ja-JP";if(jaVoice)u.voice=jaVoice;u.rate=.85;speechSynthesis.speak(u);}catch(e){}
+}
+const sayBtn=w=>{const b=el("button","say-s");b.type="button";b.innerHTML=SPK;b.setAttribute("aria-label","Nghe phát âm "+w.r);b.title="Nghe phát âm";b.onclick=e=>{e.stopPropagation();say(w);};return b;};
+
+/* Câu ví dụ: 漢字[かな] → furigana, {…} → từ đang học */
+const esc=s=>s.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
+const exHTML=s=>esc(s).replace(/([0-9０-９]*(?:・[0-9０-９]+)?[一-龯々〆ヶ]+)\[([^\]]+)\]/g,"<ruby>$1<rt>$2</rt></ruby>").replace(/\{/g,"<mark>").replace(/\}/g,"</mark>");
+const exKana=s=>s.replace(/([0-9０-９]*(?:・[0-9０-９]+)?[一-龯々〆ヶ]+)\[([^\]]+)\]/g,"$2").replace(/[{}\s]/g,"").replace(/^[AB]：/,"");
+function sayRaw(txt){if(!canSay)return;try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(txt);u.lang="ja-JP";if(jaVoice)u.voice=jaVoice;u.rate=.85;speechSynthesis.speak(u);}catch(e){}}
+function exBlock(w,cls){
+  const box=el("div",cls||"ex"); if(!w.ex) return null;
+  const jp=el("span","ex-jp"); const s=el("span"); s.innerHTML=exHTML(w.ex); jp.append(s);
+  if(canSay){const b=el("button","say-s");b.type="button";b.innerHTML=SPK;b.setAttribute("aria-label","Nghe câu ví dụ");b.title="Nghe câu ví dụ";b.onclick=e=>{e.stopPropagation();sayRaw(exKana(w.ex));};jp.append(b);}
+  box.append(jp); if(w.exv) box.append(el("span","ex-vn",w.exv)); return box;
+}
+
+/* Cards */
+function renderCard(){
+  const d=deck(), card=$("card"), box=$("backBox");
+  card.classList.remove("flipped");
+  $("knownCount").textContent=`Đã thuộc ${known.size}/${WORDS.length}`;
+  if(!d.length){
+    $("frontTxt").className="big vn";$("frontTxt").textContent="Thuộc hết rồi!";$("frontPhr").textContent="";$("sayCard").hidden=true;
+    box.innerHTML="";$("focusF").textContent="";$("focusB").textContent="";
+    $("pos").textContent="0 / 0";$("bar").style.width="100%";$("tagF").hidden=true;return;
+  }
+  if(idx>=d.length) idx=d.length-1; if(idx<0) idx=0;
+  const w=d[idx];
+  $("focusF").textContent=gLabel(w);
+  $("focusB").textContent=gLabel(w);
+  $("frontPhr").textContent=(dir==="jv"&&w.hasK)?w.r:"";
+  $("sayCard").hidden=!canSay||dir!=="jv";
+  if(dir==="jv"){$("frontTxt").className="big jp"+(isLong(w.w)?" long":"");$("frontTxt").textContent=w.w;}
+  else{$("frontTxt").className="big vn";$("frontTxt").textContent=w.vn;}
+  box.innerHTML="";
+  if(dir==="jv"){
+    box.append(el("span","b-vn",w.vn));
+    if(w.hasK) box.append(el("span","b-hv",w.hv));
+    const ex=exBlock(w); if(ex) box.append(ex);
+  }else{
+    box.append(el("span","b-word"+(isLong(w.w)?" long":""),w.w));
+    if(w.hasK) box.append(el("span","b-read",w.r),el("span","b-hv",w.hv));
+    const ex=exBlock(w); if(ex) box.append(ex);
+  }
+  $("tagF").hidden=!known.has(w.id);
+  $("pos").textContent=`${idx+1} / ${d.length}`;
+  $("bar").style.width=((idx+1)/d.length*100)+"%";
+}
+const flip=()=>{if(deck().length)$("card").classList.toggle("flipped")};
+const go=s=>{const n=deck().length;if(!n)return;
+  const c=$("card"); if(c.classList.contains("flipped")){c.classList.remove("flipped");setTimeout(()=>{idx=(idx+s+n)%n;renderCard();},220);}
+  else{idx=(idx+s+n)%n;renderCard();}};
+function mark(isKnown){
+  const d=deck(); if(!d.length) return; const w=d[idx];
+  isKnown?known.add(w.id):known.delete(w.id); save();
+  if(onlyLearn && isKnown){renderCard();} else go(1);
+}
+let swiped=false, tx=0, ty=0;
+$("card").addEventListener("touchstart",e=>{const p=e.changedTouches[0];tx=p.clientX;ty=p.clientY;swiped=false;},{passive:true});
+$("card").addEventListener("touchend",e=>{const p=e.changedTouches[0],dx=p.clientX-tx,dy=p.clientY-ty;if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy)*1.5){swiped=true;go(dx<0?1:-1);}},{passive:true});
+$("card").onclick=()=>{if(swiped){swiped=false;return;}flip();};
+$("sayCard").onclick=e=>{e.stopPropagation();const d=deck();if(d.length)say(d[idx]);};
+$("prev").onclick=()=>go(-1); $("next").onclick=()=>go(1);
+$("mKnown").onclick=()=>mark(true); $("mLearn").onclick=()=>mark(false);
+$("shuffle").onclick=()=>{order=shuffle(order);idx=0;renderCard();};
+$("order").onclick=()=>{order=WORDS.map(w=>w.id);idx=0;renderCard();};
+$("reset").onclick=()=>{$("reset").hidden=true;$("resetConfirm").hidden=false;};
+$("resetNo").onclick=()=>{$("reset").hidden=false;$("resetConfirm").hidden=true;};
+$("resetYes").onclick=()=>{known.clear();save();$("reset").hidden=false;$("resetConfirm").hidden=true;renderAll();};
+
+/* Quiz — "Chọn cách đọc" và "Chọn Kanji" chỉ dùng từ có chữ Hán; "Chọn nghĩa" dùng mọi từ.
+   Nhiễu nghĩa/Kanji ưu tiên cùng từ loại. */
+const QT={
+  read:{ok:w=>w.hasK,ask:w=>"Cách đọc của từ này là?",p:w=>({t:w.w,c:"jp"}),a:w=>({t:w.r,c:"jp"})},
+  mean:{ok:()=>true,ask:w=>"Nghĩa của từ này là?",p:w=>({t:w.w,c:"jp"}),a:w=>({t:w.vn,c:"vn"})},
+  kanji:{ok:w=>w.hasK,ask:()=>"Từ viết bằng Kanji đúng là?",p:w=>({t:w.vn,c:"vn"}),a:w=>({t:w.w,c:"jp"})}
+};
+let qWord=null, answered=false, right=0, total=0, qQueue=[], qKey="";
+function newQuestion(){
+  const t=QT[qt];
+  let pool=deck().filter(t.ok); if(!pool.length) pool=WORDS.filter(inScope).filter(t.ok); if(!pool.length) pool=WORDS.filter(t.ok);
+  if(!pool.length){$("qPhr").textContent="";$("qAsk").textContent="Bộ từ này không có từ viết bằng Kanji. Hãy chọn dạng “Chọn nghĩa”.";$("qTxt").textContent="";$("opts").innerHTML="";$("qExplain").hidden=true;$("qNext").hidden=true;return;}
+  const qk=[set,grp,qt,onlyLearn].join("|"), ids=new Set(pool.map(w=>w.id));
+  qQueue=qQueue.filter(i=>ids.has(i));
+  if(qk!==qKey||!qQueue.length){qKey=qk;qQueue=shuffle([...ids]);if(qQueue.length>1&&qWord&&qQueue[0]===qWord.id)qQueue.push(qQueue.shift());}
+  qWord=WORDS[qQueue.shift()];
+  const correct=t.a(qWord).t;
+  let opts;
+  if(qt==="read"){
+    opts=shuffle([{ok:true,t:correct},...qWord.dis.filter(x=>x!==correct).slice(0,3).map(x=>({ok:false,t:x}))]).map(o=>({...o,c:"jp"}));
+  }else{
+    const seen=new Set([correct]);
+    const base=WORDS.filter(t.ok).filter(w=>w.id!==qWord.id);
+    const other=Object.values(SETS).filter(x=>x!==WORDS).flat().filter(t.ok);
+    const cand=[...shuffle(base.filter(w=>w.g===qWord.g)),...shuffle(base.filter(w=>w.g!==qWord.g)),...shuffle(other)];
+    const others=[];
+    for(const w of cand){const v=t.a(w).t; if(!seen.has(v)){seen.add(v);others.push({ok:false,t:v,c:t.a(w).c});} if(others.length===3)break;}
+    opts=shuffle([{ok:true,t:correct,c:t.a(qWord).c},...others]);
+  }
+  $("qAsk").textContent=t.ask(qWord);
+  const p=t.p(qWord), q=$("qTxt"); q.className="big "+p.c+(p.c==="jp"&&isLong(p.t)?" long":""); q.textContent=p.t;
+  $("qPhr").textContent=(qt==="mean"&&qWord.hasK)?qWord.r:"";
+  $("opts").innerHTML="";
+  opts.forEach((o,i)=>{
+    const b=el("button","opt"); b.dataset.ok=o.ok;
+    b.append(el("kbd",null,String(i+1)),el("span",o.c,o.t));
+    b.onclick=()=>pick(b); $("opts").appendChild(b);
+  });
+  answered=false; $("qNext").hidden=true; $("qExplain").hidden=true;
+}
+function pick(btn){
+  if(answered) return; answered=true; total++;
+  const ok=btn.dataset.ok==="true", wasKnown=known.has(qWord.id); if(ok) right++; else if(wasKnown){known.delete(qWord.id);save();}
+  [...$("opts").children].forEach(b=>{if(b.dataset.ok==="true")b.classList.add("right");});
+  if(!ok) btn.classList.add("wrong");
+  $("score").textContent=`Đúng ${right} / ${total}`;
+  const x=$("qExplain"); x.innerHTML="";
+  x.append(el("span","jp",qWord.w+(qWord.hasK?"　"+qWord.r:"")));
+  if(canSay) x.append(sayBtn(qWord));
+  if(!ok&&wasKnown) x.append(el("span",null," · Đã chuyển về “Chưa thuộc”"));
+  x.append(document.createElement("br"),
+    el("span",null,(qWord.hv?qWord.hv+" · ":"")+qWord.vn+" · "+qWord.g));
+  if(qWord.ex){const e=el("div");e.className="ex-jp";e.innerHTML=exHTML(qWord.ex);x.append(e,el("div","ex-vn",qWord.exv));}
+  x.hidden=false;
+  $("qNext").hidden=false; $("qNext").focus();
+}
+$("qNext").onclick=newQuestion;
+
+/* List */
+function renderList(){
+  const s=$("search").value.trim().toLowerCase();
+  const items=WORDS.filter(inScope).filter(w=>!s||[w.w,w.r,w.hv.toLowerCase(),w.vn.toLowerCase()].some(f=>f.includes(s))).filter(w=>!onlyLearn||!known.has(w.id));
+  const box=$("list"); box.innerHTML="";
+  if(!items.length){box.innerHTML='<div class="list"><div class="empty">Không có từ nào khớp. Thử từ khác nhé.</div></div>';return;}
+  GROUPS.forEach(g=>{
+    const its=items.filter(w=>w.g===g); if(!its.length) return;
+    const sec=el("div","grp"); const h=el("h2"); h.append(el("b",null,JPG[g]),document.createTextNode(g));
+    const lst=el("div","list");
+    its.forEach(w=>{
+      const r=el("div","row");
+      const a=el("div","w"); a.append(el("span","jp",w.w)); if(w.hasK) a.append(el("span","rd",w.r));
+      const m=el("div","m"); if(w.hv) m.append(el("span","hv",w.hv)); m.append(el("span","vn",w.vn));
+      if(w.ex){const e=el("span","ex-s");e.innerHTML=exHTML(w.ex);m.append(e);}
+      const d=el("span","dot"+(known.has(w.id)?" k":"")); d.title=known.has(w.id)?"Đã thuộc":"Chưa thuộc";
+      if(canSay){r.classList.add("sp");r.append(a,m,sayBtn(w),d);} else r.append(a,m,d);
+      lst.appendChild(r);
+    });
+    sec.append(h,lst); box.appendChild(sec);
+  });
+}
+$("search").oninput=renderList;
+
+function renderAll(){
+  document.querySelectorAll("[data-mode]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.mode===mode));
+  document.querySelectorAll("[data-dir]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.dir===dir));
+  document.querySelectorAll("[data-qt]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.qt===qt));
+  const anyK=WORDS.some(w=>w.hasK);
+  if(!anyK&&qt!=="mean") qt="mean";
+  document.querySelectorAll("[data-qt]").forEach(b=>{b.disabled=!anyK&&b.dataset.qt!=="mean";b.style.opacity=b.disabled?".4":"";b.title=b.disabled?"Bộ từ này chỉ viết bằng kana":"";b.setAttribute("aria-pressed",b.dataset.qt===qt);});
+  $("onlyLearn").setAttribute("aria-pressed",onlyLearn);
+  [...$("grpSel").options].forEach(o=>o.selected=o.value===grp);
+  ["cards","quiz","list"].forEach(m=>$("v-"+m).hidden=m!==mode);
+  if(mode==="cards") renderCard(); else if(mode==="quiz") newQuestion(); else renderList();
+}
+document.querySelectorAll("[data-set]").forEach(b=>b.onclick=()=>{if(b.dataset.set!==set){useSet(b.dataset.set);renderAll();}});
+document.querySelectorAll("[data-mode]").forEach(b=>b.onclick=()=>{mode=b.dataset.mode;renderAll();});
+document.querySelectorAll("[data-dir]").forEach(b=>b.onclick=()=>{dir=b.dataset.dir;renderAll();});
+document.querySelectorAll("[data-qt]").forEach(b=>b.onclick=()=>{qt=b.dataset.qt;renderAll();});
+$("grpSel").onchange=e=>{grp=e.target.value;idx=0;renderAll();};
+$("onlyLearn").onclick=()=>{onlyLearn=!onlyLearn;idx=0;renderAll();};
+
+document.addEventListener("keydown",e=>{
+  if(e.target.tagName==="INPUT"||e.target.tagName==="SELECT") return;
+  if(mode==="cards"){
+    if(e.code==="Space"){e.preventDefault();flip();}
+    else if(e.key==="ArrowRight") go(1);
+    else if(e.key==="ArrowLeft") go(-1);
+    else if(e.key==="1") mark(false);
+    else if(e.key==="2") mark(true);
+    else if(e.key==="p"||e.key==="P"){const d=deck();if(d.length&&canSay)say(d[idx]);}
+  } else if(mode==="quiz"){
+    const n=parseInt(e.key,10);
+    if(n>=1&&n<=4&&!answered){const b=$("opts").children[n-1];if(b)pick(b);}
+    else if((e.key==="Enter"||e.code==="Space")&&answered){e.preventDefault();newQuestion();}
+  }
+});
+useSet("u5");
+renderAll();
+}
+</script>
+</body>
+</html>
